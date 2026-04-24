@@ -1,26 +1,51 @@
 # Batch Matrix Parser
 
-This Python Tkinter app designed to extract matrix data from an uploaded image and export the results to an Excel workbook (`.xlsx`), with each detected matrix written to its own worksheet.
+A Python Tkinter desktop app that extracts matrix data from an uploaded image and exports the results to an Excel workbook (`.xlsx`).
 
-## User Flow
+## Features
 
-1. Start on the intro screen.
-2. Upload one image that contains matrix content.
-3. Review the selected image before extraction.
-4. Export and save the generated Excel file.
+- Upload an image containing matrix content
+- Review the image before extraction
+- Export detected matrices to Excel
+- Save each detected matrix to its own worksheet
+- Read matrix values row by row, from left to right
 
-## Output
+## Getting Started
 
-- File format: `.xlsx`
-- Worksheet organization: one matrix per sheet
-- Matrix reading order: row by row, from left to right
+### Option 1: Run from an IDE
 
-## Using the Tool
+Open `app.py` in your preferred Python IDE and run the script.
 
-1. Ensure you have Python locally installed
-1. Download the [Python script](app.py)
-2. Open a terminal at the download location and run the following command:
+### Option 2: Run from the Terminal
 
-```bash
-python app.py
-```
+1. Install Python locally.
+2. Make sure Python is available from your terminal by running:
+
+   ```bash
+   python --version
+   ```
+
+   On some systems, you may need to use:
+
+   ```bash
+   python3 --version
+   ```
+
+3. Download the [Python script](app.py).
+4. Open a terminal in the download location and run:
+
+   ```bash
+   python app.py
+   ```
+
+   Or, if your system uses `python3`:
+
+   ```bash
+   python3 app.py
+   ```
+
+## Output Format
+
+- **File type:** `.xlsx`
+- **Worksheet organization:** one matrix per sheet
+- **Reading order:** row by row, left to right
